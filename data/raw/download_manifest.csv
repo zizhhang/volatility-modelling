@@ -1,0 +1,5 @@
+index,ticker,requested_start,requested_end_exclusive,actual_first_date,actual_last_date,observations,downloaded_at_utc,source,price_field
+S&P 500,^GSPC,2005-01-01,2026-01-01,2005-01-03,2025-12-31,5283,2026-08-25 05:00:48.783115+00:00,Yahoo Finance via yfinance,Adj Close
+Euro Stoxx 50,^STOXX50E,2005-01-01,2026-01-01,2007-03-30,2025-12-30,4701,2026-08-25 05:00:48.783115+00:00,Yahoo Finance via yfinance,Adj Close
+FTSE 100,^FTSE,2005-01-01,2026-01-01,2005-01-04,2025-12-31,5303,2026-08-25 05:00:48.783115+00:00,Yahoo Finance via yfinance,Adj Close
+Nikkei 225,^N225,2005-01-01,2026-01-01,2005-01-04,2025-12-30,5138,2026-08-25 05:00:48.783115+00:00,Yahoo Finance via yfinance,Adj Close
