@@ -116,7 +116,7 @@ Parameters are estimated using observations strictly before 2021-01-01. The fitt
 The two GARCH models are compared with an EWMA(0.94) forecast and a trailing 21-day variance forecast. Because true daily variance is latent, squared daily returns are used as a noisy proxy. The primary loss is QLIKE,
 
 $$
-\operatorname{QLIKE}_t
+\text{QLIKE}_t
 =\log(\widehat{\sigma}_t^2)
 +\frac{r_t^2}{\widehat{\sigma}_t^2},
 $$
